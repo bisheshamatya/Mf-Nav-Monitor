@@ -1,0 +1,50 @@
+name: Update mutual fund data
+
+on:
+  schedule:
+    - cron: "*/10 5-9 * * 0-4"
+    - cron: "30 11 * * 0-4"
+    - cron: "30 2 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Install nepalstock.com client (optional)
+        continue-on-error: true
+        run: pip install "git+https://github.com/basic-bgnr/NepseUnofficialApi"
+
+      - name: Fetch data
+        run: python scraper/fetch_data.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name  "mf-data-bot"
+          git config user.email "mf-data-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Data update $(TZ=Asia/Kathmandu date '+%Y-%m-%d %H:%M') NPT"
+            git pull --rebase --autostash || true
+            git push
+          fi
