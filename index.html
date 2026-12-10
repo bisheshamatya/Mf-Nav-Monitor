@@ -91,6 +91,13 @@
   .legend i.c { border-radius: 50%; }
   .legend i.ln { height: 3px; border-radius: 2px; vertical-align: 3px; }
 
+  .histwait { display: none; height: 360px; border: 1px dashed var(--border); border-radius: 8px; background: var(--surface-2); padding: 28px 24px; flex-direction: column; justify-content: center; gap: 18px; }
+  .histwait .big { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .histwait .big div { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }
+  .histwait .big span.k { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-2); }
+  .histwait .big b { font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .histwait p { margin: 0; font-size: 13.5px; color: var(--text-2); line-height: 1.5; }
+  @media (max-width: 560px) { .histwait { height: auto; } .histwait .big b { font-size: 20px; } }
   .detail { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8px 16px; font-size: 13px; margin-top: 12px; }
   .detail div span.lb { display: block; color: var(--text-2); font-size: 11.5px; text-transform: uppercase; letter-spacing: .5px; }
   .detail div b { font-weight: 600; font-variant-numeric: tabular-nums; }
@@ -187,8 +194,9 @@
         <select id="histSel" aria-label="Choose fund"></select>
       </div>
       <p class="note" id="histNote">Daily closing premium/(discount). History builds up one point per trading day.</p>
-      <div class="chartbox tall"><canvas id="histChart" aria-label="Line chart of discount history"></canvas></div>
-      <div class="legend"><span><i class="ln" style="background:var(--series-1)"></i>Vs weekly NAV</span><span><i class="ln" style="background:var(--series-2)"></i>Vs monthly NAV</span></div>
+      <div class="chartbox tall" id="histBox"><canvas id="histChart" aria-label="Line chart of discount history"></canvas></div>
+      <div class="histwait" id="histWait"></div>
+      <div class="legend" id="histLegend"><span><i class="ln" style="background:var(--series-1)"></i>Vs weekly NAV</span><span><i class="ln" style="background:var(--series-2)"></i>Vs monthly NAV</span></div>
       <div class="detail" id="detail"></div>
     </div>
   </section>
@@ -371,6 +379,12 @@
   Chart.defaults.color = tickColor;
   const tooltipBase = { backgroundColor: "#191919", titleFont: { weight: "600" }, padding: 10, cornerRadius: 6, displayColors: false };
 
+  function axisPct(v) {
+    const r = Math.round(v * 10) / 10;
+    const t = Math.abs(r).toLocaleString("en-IN", { maximumFractionDigits: 1 });
+    return r < 0 ? "(" + t + "%)" : t + "%";
+  }
+
   function discKey() { return state.basis === "monthly" ? "disc_monthly" : "disc_weekly"; }
 
   function renderBar() {
@@ -388,7 +402,7 @@
         label: (it) => { const f = rows[it.dataIndex]; return ["Prem/(Disc): " + pdText(f[k]), "LTP " + num(f.ltp) + "  |  " + (state.basis === "monthly" ? "Monthly" : "Weekly") + " NAV " + num(state.basis === "monthly" ? f.monthly_nav : f.weekly_nav)]; } } }) },
       scales: {
         x: { grid: { display: false }, ticks: { autoSkip: window.innerWidth < 700, maxRotation: 90, minRotation: 60, font: { size: 10.5 } } },
-        y: { grid: { color: gridColor }, border: { display: false }, ticks: { callback: (v) => (v < 0 ? "(" + Math.abs(v) + "%)" : v + "%") } },
+        y: { grid: { color: gridColor }, border: { display: false }, ticks: { callback: axisPct } },
       },
     };
     draw("barChart", "bar", data, opts);
@@ -421,7 +435,7 @@
         label: (it) => ["Prem/(Disc): " + pdText(it.raw.y), "Years to maturity: " + num(it.raw.x, 1), it.raw.f.outlier ? "Far from trend (" + (it.raw.f.fit_residual > 0 ? "narrower" : "wider") + " than peers)" : ""].filter(Boolean) } }) },
       scales: {
         x: { type: "linear", title: { display: true, text: "Years to maturity" }, grid: { color: gridColor }, border: { display: false } },
-        y: { title: { display: true, text: "Premium/(discount)" }, grid: { color: gridColor }, border: { display: false }, ticks: { callback: (v) => (v < 0 ? "(" + Math.abs(v) + "%)" : v + "%") } },
+        y: { title: { display: true, text: "Premium/(discount)" }, grid: { color: gridColor }, border: { display: false }, ticks: { callback: axisPct } },
       },
     };
     draw("scatterChart", "scatter", { datasets }, opts, [labelPlugin]);
@@ -446,11 +460,21 @@
       ? "Daily closing premium/(discount). History started on " + fmtDate(rows[0] && rows[0].date) + " and adds one point per trading day."
       : "Daily closing premium/(discount), " + rows.length + " trading days from " + fmtDate(rows[0].date) + ".";
     const single = rows.length < 2;
+    $("histBox").style.display = single ? "none" : "";
+    $("histWait").style.display = single ? "flex" : "none";
+    document.querySelectorAll("#histLegend").forEach((el) => (el.style.display = single ? "none" : ""));
+    if (single) {
+      const r = rows[0] || {};
+      $("histNote").textContent = "Daily closing premium/(discount), one point per trading day.";
+      $("histWait").innerHTML = '<div class="big"><div><span class="k">Vs weekly NAV</span><b>' + pd(r.disc_weekly) + '</b></div><div><span class="k">Vs monthly NAV</span><b>' + pd(r.disc_monthly) + "</b></div></div>" +
+        "<p>Tracking for this fund started on " + fmtDate(r.date) + ". The history chart appears from the second trading day and adds one point at each close.</p>";
+      if (state.charts.histChart) { state.charts.histChart.destroy(); delete state.charts.histChart; }
+    }
     const data = {
       labels: rows.map((r) => fmtDate(r.date)),
       datasets: [
-        { label: "Vs weekly NAV", data: rows.map((r) => r.disc_weekly), borderColor: "#257de0", backgroundColor: "#257de0", borderWidth: 2, pointRadius: single ? 6 : 0, pointHoverRadius: 5, tension: 0.2, spanGaps: true },
-        { label: "Vs monthly NAV", data: rows.map((r) => r.disc_monthly), borderColor: "#f47230", backgroundColor: "#f47230", borderWidth: 2, pointRadius: single ? 6 : 0, pointHoverRadius: 5, tension: 0.2, spanGaps: true },
+        { label: "Vs weekly NAV", data: rows.map((r) => r.disc_weekly), borderColor: "#257de0", backgroundColor: "#257de0", borderWidth: 2, pointRadius: single ? 6 : 0, pointHoverRadius: 5, tension: 0, spanGaps: true },
+        { label: "Vs monthly NAV", data: rows.map((r) => r.disc_monthly), borderColor: "#f47230", backgroundColor: "#f47230", borderWidth: 2, pointRadius: single ? 6 : 0, pointHoverRadius: 5, tension: 0, spanGaps: true },
       ],
     };
     const opts = {
@@ -461,11 +485,11 @@
         afterBody: (it) => { const r = rows[it[0].dataIndex]; return r && r.ltp != null ? ["LTP " + num(r.ltp)] : []; } } }) },
       scales: {
         x: { grid: { display: false }, ticks: { maxTicksLimit: 8, maxRotation: 0 } },
-        y: { grid: { color: gridColor }, border: { display: false }, ticks: { callback: (v) => (v < 0 ? "(" + Math.abs(v) + "%)" : v + "%") } },
+        y: { grid: { color: gridColor }, border: { display: false }, ticks: { callback: axisPct } },
       },
     };
     opts.scales.y.grace = "15%";
-    draw("histChart", "line", data, opts);
+    if (!single) draw("histChart", "line", data, opts);
     const item = (l, v) => '<div><span class="lb">' + l + "</span><b>" + v + "</b></div>";
     $("detail").innerHTML = [
       item("LTP", num(f.ltp) + (f.price_source ? ' <span class="small" style="display:inline">' + esc(f.price_source) + "</span>" : "")),
