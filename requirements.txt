@@ -1,0 +1,8 @@
+beautifulsoup4>=4.12
+lxml>=5.0
+curl_cffi>=0.7
+requests>=2.31
+nepali-datetime>=1.0.8
+pytest>=8.0
+# nepalstock.com live prices use the `nepse` package, installed separately in the
+# workflow (see .github/workflows/update-data.yml) so a failed install never stops a run.
