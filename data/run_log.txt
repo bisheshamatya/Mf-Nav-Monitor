@@ -88,3 +88,9 @@
 2026-12-14 09:25:37,945 INFO ShareSansar live           ok (0.6s)
 2026-12-14 09:25:38,297 INFO NepseAlpha live            ok (0.4s)
 2026-12-14 09:25:38,301 INFO Wrote 47 funds | market closed | prices: {'ShareSansar': 45, 'NepseAlpha': 2} | warnings: 0
+2026-12-14 11:26:23,754 INFO Run at 2026-12-14T17:11+05:45 NPT using curl_cffi
+2026-12-14 11:26:24,708 INFO NepseAlpha NAV             ok (1.0s)
+2026-12-14 11:26:25,385 INFO ShareSansar NAV            ok (0.7s)
+2026-12-14 11:26:26,314 INFO ShareSansar live           ok (0.9s)
+2026-12-14 11:26:26,627 INFO NepseAlpha live            ok (0.3s)
+2026-12-14 11:26:26,631 INFO Wrote 47 funds | market closed | prices: {'ShareSansar': 45, 'NepseAlpha': 2} | warnings: 0

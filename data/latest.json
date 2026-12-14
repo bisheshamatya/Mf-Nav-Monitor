@@ -1,6 +1,6 @@
 {
- "generated_at_npt": "2026-12-14 15:10",
- "generated_at_utc": "2026-12-14T09:25:35Z",
+ "generated_at_npt": "2026-12-14 17:11",
+ "generated_at_utc": "2026-12-14T11:26:23Z",
  "market": {
   "open": false,
   "status_text": "Market Closed",
@@ -17,17 +17,17 @@
  },
  "stale_nav_days": 10,
  "fit": {
-  "intercept": -6.4682,
-  "slope": -0.1491,
-  "resid_sd": 2.706,
+  "intercept": -6.4119,
+  "slope": -0.1536,
+  "resid_sd": 2.692,
   "z": 1.5
  },
  "summary": {
   "count": 47,
   "count_priced": 47,
-  "avg_disc_weekly": -7.38,
+  "avg_disc_weekly": -7.35,
   "median_disc_weekly": -7.93,
-  "size_weighted_disc_weekly": -6.9,
+  "size_weighted_disc_weekly": -6.88,
   "avg_disc_monthly": -7.93,
   "widest": {
    "symbol": "NICEF",
@@ -38,7 +38,7 @@
    "disc": 3.71
   },
   "count_premium": 2,
-  "count_stale_nav": 18
+  "count_stale_nav": 15
  },
  "warnings": [],
  "funds": [
@@ -72,9 +72,9 @@
    "asset_cash_pct": 72.87,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.11,
-   "pe_ratio": 28.46,
+   "pe_ratio": 28.26,
    "outlier": false,
-   "fit_residual": -3.25
+   "fit_residual": -3.26
   },
   {
    "symbol": "RBBF40",
@@ -106,7 +106,7 @@
    "asset_cash_pct": 10.02,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.79,
-   "pe_ratio": 50.81,
+   "pe_ratio": 50.63,
    "outlier": false,
    "fit_residual": -2.53
   },
@@ -140,43 +140,9 @@
    "asset_cash_pct": 24.01,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.92,
-   "pe_ratio": 51.52,
+   "pe_ratio": 51.25,
    "outlier": false,
-   "fit_residual": -3.71
-  },
-  {
-   "symbol": "SAEF2",
-   "name": "Sanima Equity Fund-2",
-   "manager": "Sanima Capital",
-   "fund_size_npr": 1250000000.0,
-   "fund_size_units": 125000000,
-   "maturity_date": "2036-06-18",
-   "years_to_maturity": 9.51,
-   "maturity_bucket": ">5y",
-   "ltp": 9.19,
-   "prev_close": 9.18,
-   "change_pct": 0.11,
-   "volume": 3600.0,
-   "price_time": null,
-   "price_source": "ShareSansar",
-   "weekly_nav": 10.2,
-   "weekly_nav_date": "2026-11-27",
-   "weekly_nav_age_days": 17,
-   "weekly_nav_stale": true,
-   "weekly_nav_source": "NepseAlpha",
-   "monthly_nav": 10.2,
-   "monthly_nav_date": "2026-11-16",
-   "monthly_nav_label": "Kartik 2083",
-   "monthly_nav_source": "NepseAlpha",
-   "disc_weekly": -9.9,
-   "disc_monthly": -9.9,
-   "asset_equity_pct": 68.05,
-   "asset_cash_pct": 18.07,
-   "asset_fixed_income_pct": 13.88,
-   "expense_ratio_pct": 1.82,
-   "pe_ratio": 56.05,
-   "outlier": false,
-   "fit_residual": -2.01
+   "fit_residual": -3.75
   },
   {
    "symbol": "GSY",
@@ -208,9 +174,43 @@
    "asset_cash_pct": 4.72,
    "asset_fixed_income_pct": 2.34,
    "expense_ratio_pct": 2.14,
-   "pe_ratio": 69.08,
+   "pe_ratio": 68.73,
    "outlier": false,
-   "fit_residual": -2.14
+   "fit_residual": -2.16
+  },
+  {
+   "symbol": "SAEF2",
+   "name": "Sanima Equity Fund-2",
+   "manager": "Sanima Capital",
+   "fund_size_npr": 1250000000.0,
+   "fund_size_units": 125000000,
+   "maturity_date": "2036-06-18",
+   "years_to_maturity": 9.51,
+   "maturity_bucket": ">5y",
+   "ltp": 9.19,
+   "prev_close": 9.18,
+   "change_pct": 0.11,
+   "volume": 3600.0,
+   "price_time": null,
+   "price_source": "ShareSansar",
+   "weekly_nav": 10.17,
+   "weekly_nav_date": "2026-12-04",
+   "weekly_nav_age_days": 10,
+   "weekly_nav_stale": false,
+   "weekly_nav_source": "ShareSansar",
+   "monthly_nav": 10.2,
+   "monthly_nav_date": "2026-11-16",
+   "monthly_nav_label": "Kartik 2083",
+   "monthly_nav_source": "NepseAlpha",
+   "disc_weekly": -9.64,
+   "disc_monthly": -9.9,
+   "asset_equity_pct": 68.05,
+   "asset_cash_pct": 18.07,
+   "asset_fixed_income_pct": 13.88,
+   "expense_ratio_pct": 1.82,
+   "pe_ratio": 55.76,
+   "outlier": false,
+   "fit_residual": -1.77
   },
   {
    "symbol": "NIBLGF",
@@ -242,9 +242,9 @@
    "asset_cash_pct": 13.0,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.89,
-   "pe_ratio": 51.15,
+   "pe_ratio": 50.81,
    "outlier": false,
-   "fit_residual": -2.2
+   "fit_residual": -2.23
   },
   {
    "symbol": "MNMF2",
@@ -276,9 +276,9 @@
    "asset_cash_pct": 27.95,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.89,
-   "pe_ratio": 29.4,
+   "pe_ratio": 29.31,
    "outlier": false,
-   "fit_residual": -1.62
+   "fit_residual": -1.63
   },
   {
    "symbol": "NIBSF2",
@@ -310,9 +310,9 @@
    "asset_cash_pct": 8.9,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.88,
-   "pe_ratio": 48.68,
+   "pe_ratio": 48.49,
    "outlier": false,
-   "fit_residual": -2.3
+   "fit_residual": -2.33
   },
   {
    "symbol": "RMF2",
@@ -344,9 +344,9 @@
    "asset_cash_pct": 4.41,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.88,
-   "pe_ratio": 56.39,
+   "pe_ratio": 56.17,
    "outlier": false,
-   "fit_residual": -1.99
+   "fit_residual": -2.02
   },
   {
    "symbol": "NSY",
@@ -378,9 +378,9 @@
    "asset_cash_pct": 21.03,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.81,
-   "pe_ratio": 49.35,
+   "pe_ratio": 49.18,
    "outlier": false,
-   "fit_residual": -1.52
+   "fit_residual": -1.53
   },
   {
    "symbol": "CSY",
@@ -412,9 +412,9 @@
    "asset_cash_pct": 24.98,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.71,
-   "pe_ratio": 48.21,
+   "pe_ratio": 47.88,
    "outlier": false,
-   "fit_residual": -1.29
+   "fit_residual": -1.3
   },
   {
    "symbol": "NICGF2",
@@ -446,9 +446,9 @@
    "asset_cash_pct": 9.79,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.87,
-   "pe_ratio": 70.88,
+   "pe_ratio": 70.55,
    "outlier": false,
-   "fit_residual": -1.96
+   "fit_residual": -1.99
   },
   {
    "symbol": "NIBLSTF",
@@ -480,9 +480,9 @@
    "asset_cash_pct": 12.91,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.91,
-   "pe_ratio": 45.59,
+   "pe_ratio": 45.35,
    "outlier": false,
-   "fit_residual": -1.25
+   "fit_residual": -1.26
   },
   {
    "symbol": "RSY2",
@@ -514,9 +514,9 @@
    "asset_cash_pct": 32.14,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.65,
-   "pe_ratio": 52.77,
+   "pe_ratio": 52.66,
    "outlier": false,
-   "fit_residual": -1.17
+   "fit_residual": -1.19
   },
   {
    "symbol": "KSY",
@@ -548,43 +548,9 @@
    "asset_cash_pct": 6.51,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.96,
-   "pe_ratio": 53.76,
+   "pe_ratio": 53.51,
    "outlier": false,
-   "fit_residual": -1.31
-  },
-  {
-   "symbol": "SLCF",
-   "name": "Sanima Large Cap Fund",
-   "manager": "Sanima Capital",
-   "fund_size_npr": 1200000000.0,
-   "fund_size_units": 120000000,
-   "maturity_date": "2028-02-05",
-   "years_to_maturity": 1.14,
-   "maturity_bucket": "<2y",
-   "ltp": 9.24,
-   "prev_close": 9.3,
-   "change_pct": -0.65,
-   "volume": 600.0,
-   "price_time": null,
-   "price_source": "ShareSansar",
-   "weekly_nav": 10.13,
-   "weekly_nav_date": "2026-11-27",
-   "weekly_nav_age_days": 17,
-   "weekly_nav_stale": true,
-   "weekly_nav_source": "NepseAlpha",
-   "monthly_nav": 10.19,
-   "monthly_nav_date": "2026-11-16",
-   "monthly_nav_label": "Kartik 2083",
-   "monthly_nav_source": "NepseAlpha",
-   "disc_weekly": -8.79,
-   "disc_monthly": -9.32,
-   "asset_equity_pct": 91.38,
-   "asset_cash_pct": 8.62,
-   "asset_fixed_income_pct": 0.0,
-   "expense_ratio_pct": 1.87,
-   "pe_ratio": 69.41,
-   "outlier": false,
-   "fit_residual": -2.15
+   "fit_residual": -1.33
   },
   {
    "symbol": "NICBF",
@@ -616,9 +582,9 @@
    "asset_cash_pct": 18.0,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.89,
-   "pe_ratio": 57.23,
+   "pe_ratio": 56.98,
    "outlier": false,
-   "fit_residual": -1.86
+   "fit_residual": -1.9
   },
   {
    "symbol": "MBLEF",
@@ -650,9 +616,9 @@
    "asset_cash_pct": 10.89,
    "asset_fixed_income_pct": 9.48,
    "expense_ratio_pct": 1.93,
-   "pe_ratio": 47.82,
+   "pe_ratio": 47.57,
    "outlier": false,
-   "fit_residual": -0.57
+   "fit_residual": -0.58
   },
   {
    "symbol": "MNMF1",
@@ -684,9 +650,9 @@
    "asset_cash_pct": 5.83,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.89,
-   "pe_ratio": 85.7,
+   "pe_ratio": 85.22,
    "outlier": false,
-   "fit_residual": -0.91
+   "fit_residual": -0.93
   },
   {
    "symbol": "LVF2",
@@ -718,9 +684,9 @@
    "asset_cash_pct": 17.55,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.79,
-   "pe_ratio": 63.47,
+   "pe_ratio": 63.17,
    "outlier": false,
-   "fit_residual": -1.04
+   "fit_residual": -1.07
   },
   {
    "symbol": "NMBHF2",
@@ -752,9 +718,43 @@
    "asset_cash_pct": 11.4,
    "asset_fixed_income_pct": 2.82,
    "expense_ratio_pct": 2.09,
-   "pe_ratio": 53.12,
+   "pe_ratio": 52.86,
    "outlier": false,
-   "fit_residual": -0.59
+   "fit_residual": -0.61
+  },
+  {
+   "symbol": "SLCF",
+   "name": "Sanima Large Cap Fund",
+   "manager": "Sanima Capital",
+   "fund_size_npr": 1200000000.0,
+   "fund_size_units": 120000000,
+   "maturity_date": "2028-02-05",
+   "years_to_maturity": 1.14,
+   "maturity_bucket": "<2y",
+   "ltp": 9.24,
+   "prev_close": 9.3,
+   "change_pct": -0.65,
+   "volume": 600.0,
+   "price_time": null,
+   "price_source": "ShareSansar",
+   "weekly_nav": 10.07,
+   "weekly_nav_date": "2026-12-04",
+   "weekly_nav_age_days": 10,
+   "weekly_nav_stale": false,
+   "weekly_nav_source": "ShareSansar",
+   "monthly_nav": 10.19,
+   "monthly_nav_date": "2026-11-16",
+   "monthly_nav_label": "Kartik 2083",
+   "monthly_nav_source": "NepseAlpha",
+   "disc_weekly": -8.24,
+   "disc_monthly": -9.32,
+   "asset_equity_pct": 91.38,
+   "asset_cash_pct": 8.62,
+   "asset_fixed_income_pct": 0.0,
+   "expense_ratio_pct": 1.87,
+   "pe_ratio": 69.04,
+   "outlier": false,
+   "fit_residual": -1.65
   },
   {
    "symbol": "SEF2",
@@ -786,7 +786,7 @@
    "asset_cash_pct": 28.56,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.05,
-   "pe_ratio": 29.2,
+   "pe_ratio": 29.09,
    "outlier": false,
    "fit_residual": 0.04
   },
@@ -820,9 +820,9 @@
    "asset_cash_pct": 16.13,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.86,
-   "pe_ratio": 68.16,
+   "pe_ratio": 67.98,
    "outlier": false,
-   "fit_residual": -1.32
+   "fit_residual": -1.37
   },
   {
    "symbol": "NBF3",
@@ -854,43 +854,9 @@
    "asset_cash_pct": 4.14,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.92,
-   "pe_ratio": 68.29,
+   "pe_ratio": 67.87,
    "outlier": false,
-   "fit_residual": -0.75
-  },
-  {
-   "symbol": "SAGF",
-   "name": "Sanima Growth Fund",
-   "manager": "Sanima Capital",
-   "fund_size_npr": 672532600.0,
-   "fund_size_units": 67253260,
-   "maturity_date": "2032-11-26",
-   "years_to_maturity": 5.95,
-   "maturity_bucket": ">5y",
-   "ltp": 9.31,
-   "prev_close": 9.25,
-   "change_pct": 0.65,
-   "volume": 5340.0,
-   "price_time": null,
-   "price_source": "ShareSansar",
-   "weekly_nav": 10.11,
-   "weekly_nav_date": "2026-11-27",
-   "weekly_nav_age_days": 17,
-   "weekly_nav_stale": true,
-   "weekly_nav_source": "NepseAlpha",
-   "monthly_nav": 10.18,
-   "monthly_nav_date": "2026-11-16",
-   "monthly_nav_label": "Kartik 2083",
-   "monthly_nav_source": "NepseAlpha",
-   "disc_weekly": -7.91,
-   "disc_monthly": -8.55,
-   "asset_equity_pct": 83.07,
-   "asset_cash_pct": 9.0,
-   "asset_fixed_income_pct": 7.99,
-   "expense_ratio_pct": 1.89,
-   "pe_ratio": 65.5,
-   "outlier": false,
-   "fit_residual": -0.55
+   "fit_residual": -0.79
   },
   {
    "symbol": "C30MF",
@@ -922,9 +888,43 @@
    "asset_cash_pct": 9.0,
    "asset_fixed_income_pct": 5.21,
    "expense_ratio_pct": 2.82,
-   "pe_ratio": 43.27,
+   "pe_ratio": 43.11,
    "outlier": false,
-   "fit_residual": -0.12
+   "fit_residual": -0.14
+  },
+  {
+   "symbol": "SAGF",
+   "name": "Sanima Growth Fund",
+   "manager": "Sanima Capital",
+   "fund_size_npr": 672532600.0,
+   "fund_size_units": 67253260,
+   "maturity_date": "2032-11-26",
+   "years_to_maturity": 5.95,
+   "maturity_bucket": ">5y",
+   "ltp": 9.31,
+   "prev_close": 9.25,
+   "change_pct": 0.65,
+   "volume": 5340.0,
+   "price_time": null,
+   "price_source": "ShareSansar",
+   "weekly_nav": 10.05,
+   "weekly_nav_date": "2026-12-04",
+   "weekly_nav_age_days": 10,
+   "weekly_nav_stale": false,
+   "weekly_nav_source": "ShareSansar",
+   "monthly_nav": 10.18,
+   "monthly_nav_date": "2026-11-16",
+   "monthly_nav_label": "Kartik 2083",
+   "monthly_nav_source": "NepseAlpha",
+   "disc_weekly": -7.36,
+   "disc_monthly": -8.55,
+   "asset_equity_pct": 83.07,
+   "asset_cash_pct": 9.0,
+   "asset_fixed_income_pct": 7.99,
+   "expense_ratio_pct": 1.89,
+   "pe_ratio": 65.2,
+   "outlier": false,
+   "fit_residual": -0.03
   },
   {
    "symbol": "PSF",
@@ -956,9 +956,9 @@
    "asset_cash_pct": 6.28,
    "asset_fixed_income_pct": 2.45,
    "expense_ratio_pct": 2.18,
-   "pe_ratio": 35.91,
+   "pe_ratio": 35.76,
    "outlier": false,
-   "fit_residual": -0.56
+   "fit_residual": -0.61
   },
   {
    "symbol": "SFEF",
@@ -990,9 +990,9 @@
    "asset_cash_pct": 9.84,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.85,
-   "pe_ratio": 65.79,
+   "pe_ratio": 65.55,
    "outlier": false,
-   "fit_residual": 0.05
+   "fit_residual": 0.01
   },
   {
    "symbol": "NBF2",
@@ -1024,9 +1024,9 @@
    "asset_cash_pct": 4.68,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.04,
-   "pe_ratio": 72.21,
+   "pe_ratio": 71.84,
    "outlier": false,
-   "fit_residual": -0.28
+   "fit_residual": -0.33
   },
   {
    "symbol": "RMF1",
@@ -1058,9 +1058,9 @@
    "asset_cash_pct": 5.34,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.85,
-   "pe_ratio": 53.01,
+   "pe_ratio": 52.85,
    "outlier": false,
-   "fit_residual": -0.41
+   "fit_residual": -0.46
   },
   {
    "symbol": "RSY",
@@ -1092,9 +1092,9 @@
    "asset_cash_pct": 9.37,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.26,
-   "pe_ratio": 51.7,
+   "pe_ratio": 51.41,
    "outlier": false,
-   "fit_residual": 0.63
+   "fit_residual": 0.61
   },
   {
    "symbol": "GBIMESY2",
@@ -1126,9 +1126,9 @@
    "asset_cash_pct": 13.55,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.8,
-   "pe_ratio": 57.75,
+   "pe_ratio": 57.34,
    "outlier": false,
-   "fit_residual": 0.8
+   "fit_residual": 0.78
   },
   {
    "symbol": "KDBY",
@@ -1160,9 +1160,9 @@
    "asset_cash_pct": 8.46,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.03,
-   "pe_ratio": 56.46,
+   "pe_ratio": 56.25,
    "outlier": false,
-   "fit_residual": 0.42
+   "fit_residual": 0.39
   },
   {
    "symbol": "SBCF",
@@ -1194,9 +1194,9 @@
    "asset_cash_pct": 14.79,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.83,
-   "pe_ratio": 58.18,
+   "pe_ratio": 57.85,
    "outlier": false,
-   "fit_residual": 0.39
+   "fit_residual": 0.35
   },
   {
    "symbol": "SFMF",
@@ -1228,9 +1228,9 @@
    "asset_cash_pct": 11.69,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.12,
-   "pe_ratio": 77.52,
+   "pe_ratio": 77.2,
    "outlier": false,
-   "fit_residual": 0.23
+   "fit_residual": 0.19
   },
   {
    "symbol": "LSH12",
@@ -1262,7 +1262,7 @@
    "asset_cash_pct": 25.08,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.26,
-   "pe_ratio": 60.57,
+   "pe_ratio": 60.3,
    "outlier": false,
    "fit_residual": 1.53
   },
@@ -1296,9 +1296,9 @@
    "asset_cash_pct": 22.15,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.8,
-   "pe_ratio": 58.08,
+   "pe_ratio": 57.73,
    "outlier": false,
-   "fit_residual": -0.02
+   "fit_residual": -0.08
   },
   {
    "symbol": "KEF",
@@ -1330,9 +1330,9 @@
    "asset_cash_pct": 10.4,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.1,
-   "pe_ratio": 59.57,
+   "pe_ratio": 59.47,
    "outlier": false,
-   "fit_residual": 1.0
+   "fit_residual": 0.97
   },
   {
    "symbol": "SEF",
@@ -1364,9 +1364,9 @@
    "asset_cash_pct": 35.97,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.8,
-   "pe_ratio": 34.03,
+   "pe_ratio": 33.87,
    "outlier": false,
-   "fit_residual": 0.53
+   "fit_residual": 0.48
   },
   {
    "symbol": "SIGS3",
@@ -1398,9 +1398,9 @@
    "asset_cash_pct": 8.46,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.89,
-   "pe_ratio": 33.91,
+   "pe_ratio": 33.68,
    "outlier": false,
-   "fit_residual": 1.59
+   "fit_residual": 1.56
   },
   {
    "symbol": "PRSF",
@@ -1432,9 +1432,9 @@
    "asset_cash_pct": 13.31,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.4,
-   "pe_ratio": 35.1,
+   "pe_ratio": 34.97,
    "outlier": false,
-   "fit_residual": 1.88
+   "fit_residual": 1.85
   },
   {
    "symbol": "MMF1",
@@ -1466,9 +1466,9 @@
    "asset_cash_pct": 30.1,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.83,
-   "pe_ratio": 37.46,
+   "pe_ratio": 37.26,
    "outlier": false,
-   "fit_residual": 2.21
+   "fit_residual": 2.18
   },
   {
    "symbol": "NSIF2",
@@ -1500,9 +1500,9 @@
    "asset_cash_pct": 3.32,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.03,
-   "pe_ratio": 52.61,
+   "pe_ratio": 52.33,
    "outlier": false,
-   "fit_residual": 2.83
+   "fit_residual": 2.8
   },
   {
    "symbol": "SIGS2",
@@ -1534,9 +1534,9 @@
    "asset_cash_pct": 12.23,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.86,
-   "pe_ratio": 38.75,
+   "pe_ratio": 38.53,
    "outlier": false,
-   "fit_residual": 3.43
+   "fit_residual": 3.39
   },
   {
    "symbol": "GIBF1",
@@ -1568,9 +1568,9 @@
    "asset_cash_pct": 5.26,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.97,
-   "pe_ratio": 59.84,
+   "pe_ratio": 59.5,
    "outlier": true,
-   "fit_residual": 4.49
+   "fit_residual": 4.46
   },
   {
    "symbol": "HLICF",
@@ -1602,9 +1602,9 @@
    "asset_cash_pct": 34.93,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.79,
-   "pe_ratio": 72.36,
+   "pe_ratio": 71.88,
    "outlier": true,
-   "fit_residual": 8.12
+   "fit_residual": 8.11
   },
   {
    "symbol": "H8020",
@@ -1636,9 +1636,9 @@
    "asset_cash_pct": 11.58,
    "asset_fixed_income_pct": 9.34,
    "expense_ratio_pct": 2.2,
-   "pe_ratio": 71.92,
+   "pe_ratio": 71.59,
    "outlier": true,
-   "fit_residual": 11.19
+   "fit_residual": 11.17
   }
  ]
 }
