@@ -1,9 +1,3 @@
-2026-12-13 12:32:59,297 INFO ShareSansar NAV            ok (0.3s)
-2026-12-13 12:32:59,660 INFO ShareSansar live           ok (0.4s)
-2026-12-13 12:32:59,972 INFO NepseAlpha live            ok (0.3s)
-2026-12-13 12:32:59,975 INFO Wrote 47 funds | market closed | prices: {'ShareSansar': 40, 'NepseAlpha': 7} | warnings: 0
-2026-12-14 04:06:45,577 INFO Run at 2026-12-14T09:51+05:45 NPT using curl_cffi
-2026-12-14 04:06:46,547 INFO NepseAlpha NAV             ok (1.0s)
 2026-12-14 04:06:46,799 INFO ShareSansar NAV            ok (0.3s)
 2026-12-14 04:06:47,161 INFO ShareSansar live           ok (0.4s)
 2026-12-14 04:06:47,521 INFO NepseAlpha live            ok (0.4s)
@@ -154,3 +148,13 @@
 2026-12-17 03:06:19,639 INFO ShareSansar live           ok (0.5s)
 2026-12-17 03:06:19,978 INFO NepseAlpha live            ok (0.3s)
 2026-12-17 03:06:19,982 INFO Wrote 47 funds | market closed | prices: {'ShareSansar': 43, 'NepseAlpha': 4} | warnings: 0
+2026-12-17 05:30:24,801 INFO Run at 2026-12-17T11:15+05:45 NPT using curl_cffi
+2026-12-17 05:30:26,394 INFO NepseAlpha NAV             ok (1.6s)
+2026-12-17 05:30:26,822 INFO ShareSansar NAV            ok (0.4s)
+2026-12-17 05:30:27,205 INFO ShareSansar live           ok (0.4s)
+2026-12-17 05:30:27,542 INFO NepseAlpha live            ok (0.3s)
+2026-12-17 05:30:29,691 INFO HTTP Request: GET https://www.nepalstock.com/api/authenticate/prove "HTTP/1.1 200 OK"
+2026-12-17 05:30:31,444 INFO HTTP Request: GET https://www.nepalstock.com/api/nots/lives-market "HTTP/1.1 200 OK"
+2026-12-17 05:30:33,174 INFO HTTP Request: GET https://www.nepalstock.com/api/nots/nepse-data/market-open "HTTP/1.1 200 OK"
+2026-12-17 05:30:33,174 INFO nepalstock.com live        ok (5.6s)
+2026-12-17 05:30:33,177 INFO Wrote 47 funds | market OPEN | prices: {'NepseAlpha (NAV page)': 34, 'nepalstock.com': 13} | warnings: 0
