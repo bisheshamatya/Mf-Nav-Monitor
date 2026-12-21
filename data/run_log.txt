@@ -1,9 +1,3 @@
-2026-12-17 12:04:38,297 INFO NepseAlpha live            ok (0.3s)
-2026-12-17 12:04:38,301 INFO Wrote 47 funds | market closed | prices: {'ShareSansar': 44, 'NepseAlpha': 3} | warnings: 0
-2026-12-18 03:08:45,741 INFO Run at 2026-12-18T08:53+05:45 NPT using curl_cffi
-2026-12-18 03:08:47,498 INFO NepseAlpha NAV             ok (1.8s)
-2026-12-18 03:08:47,807 INFO ShareSansar NAV            ok (0.3s)
-2026-12-18 03:08:48,166 INFO ShareSansar live           ok (0.4s)
 2026-12-18 03:08:48,495 INFO NepseAlpha live            ok (0.3s)
 2026-12-18 03:08:48,498 INFO Wrote 47 funds | market closed | prices: {'ShareSansar': 44, 'NepseAlpha': 3} | warnings: 0
 2026-12-19 03:03:19,595 INFO Run at 2026-12-19T08:48+05:45 NPT using curl_cffi
@@ -154,3 +148,9 @@
 2026-12-21 09:50:43,515 INFO ShareSansar live           ok (0.5s)
 2026-12-21 09:50:43,823 INFO NepseAlpha live            ok (0.3s)
 2026-12-21 09:50:43,829 INFO Wrote 47 funds | market closed | prices: {'ShareSansar': 45, 'NepseAlpha': 2} | warnings: 0
+2026-12-21 12:12:48,888 INFO Run at 2026-12-21T17:57+05:45 NPT using curl_cffi
+2026-12-21 12:12:50,344 INFO NepseAlpha NAV             ok (1.5s)
+2026-12-21 12:12:50,914 INFO ShareSansar NAV            ok (0.6s)
+2026-12-21 12:12:51,340 INFO ShareSansar live           ok (0.4s)
+2026-12-21 12:12:51,662 INFO NepseAlpha live            ok (0.3s)
+2026-12-21 12:12:51,665 INFO Wrote 47 funds | market closed | prices: {'ShareSansar': 45, 'NepseAlpha': 2} | warnings: 0
