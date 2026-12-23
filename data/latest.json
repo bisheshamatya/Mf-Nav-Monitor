@@ -1,6 +1,6 @@
 {
- "generated_at_npt": "2026-12-23 15:07",
- "generated_at_utc": "2026-12-23T09:22:45Z",
+ "generated_at_npt": "2026-12-23 16:00",
+ "generated_at_utc": "2026-12-23T10:15:11Z",
  "market": {
   "open": false,
   "status_text": "Market Closed",
@@ -12,7 +12,7 @@
   "price_primary": "ShareSansar",
   "price_counts": {
    "ShareSansar": 45,
-   "NepseAlpha (NAV page)": 2
+   "NepseAlpha": 2
   }
  },
  "stale_nav_days": 10,
@@ -72,7 +72,7 @@
    "asset_cash_pct": 8.9,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.88,
-   "pe_ratio": 48.06,
+   "pe_ratio": 48.0,
    "outlier": false,
    "fit_residual": -4.26
   },
@@ -106,7 +106,7 @@
    "asset_cash_pct": 24.01,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.92,
-   "pe_ratio": 50.6,
+   "pe_ratio": 50.49,
    "outlier": false,
    "fit_residual": -3.93
   },
@@ -140,7 +140,7 @@
    "asset_cash_pct": 24.98,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.71,
-   "pe_ratio": 47.77,
+   "pe_ratio": 47.73,
    "outlier": false,
    "fit_residual": -2.93
   },
@@ -174,7 +174,7 @@
    "asset_cash_pct": 72.87,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.11,
-   "pe_ratio": 27.75,
+   "pe_ratio": 27.68,
    "outlier": false,
    "fit_residual": -2.82
   },
@@ -208,7 +208,7 @@
    "asset_cash_pct": 12.91,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.91,
-   "pe_ratio": 44.84,
+   "pe_ratio": 44.82,
    "outlier": false,
    "fit_residual": -2.69
   },
@@ -242,7 +242,7 @@
    "asset_cash_pct": 9.79,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.87,
-   "pe_ratio": 69.58,
+   "pe_ratio": 69.39,
    "outlier": false,
    "fit_residual": -2.69
   },
@@ -276,7 +276,7 @@
    "asset_cash_pct": 11.4,
    "asset_fixed_income_pct": 2.82,
    "expense_ratio_pct": 2.09,
-   "pe_ratio": 52.15,
+   "pe_ratio": 51.96,
    "outlier": false,
    "fit_residual": -2.16
   },
@@ -310,7 +310,7 @@
    "asset_cash_pct": 18.0,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.89,
-   "pe_ratio": 56.97,
+   "pe_ratio": 56.87,
    "outlier": false,
    "fit_residual": -2.67
   },
@@ -344,7 +344,7 @@
    "asset_cash_pct": 13.55,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.8,
-   "pe_ratio": 57.38,
+   "pe_ratio": 57.39,
    "outlier": false,
    "fit_residual": -1.94
   },
@@ -378,7 +378,7 @@
    "asset_cash_pct": 4.41,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.88,
-   "pe_ratio": 56.14,
+   "pe_ratio": 56.24,
    "outlier": false,
    "fit_residual": -2.14
   },
@@ -412,7 +412,7 @@
    "asset_cash_pct": 18.07,
    "asset_fixed_income_pct": 13.88,
    "expense_ratio_pct": 1.82,
-   "pe_ratio": 55.36,
+   "pe_ratio": 55.17,
    "outlier": false,
    "fit_residual": -1.74
   },
@@ -446,7 +446,7 @@
    "asset_cash_pct": 13.0,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.89,
-   "pe_ratio": 50.42,
+   "pe_ratio": 50.39,
    "outlier": false,
    "fit_residual": -2.05
   },
@@ -462,7 +462,7 @@
    "ltp": 9.88,
    "prev_close": 10.1,
    "change_pct": -2.18,
-   "volume": 300.0,
+   "volume": 400.0,
    "price_time": null,
    "price_source": "ShareSansar",
    "weekly_nav": 10.83,
@@ -480,7 +480,7 @@
    "asset_cash_pct": 35.97,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.8,
-   "pe_ratio": 33.59,
+   "pe_ratio": 33.53,
    "outlier": false,
    "fit_residual": -2.56
   },
@@ -496,7 +496,7 @@
    "ltp": 9.03,
    "prev_close": 9.01,
    "change_pct": 0.22,
-   "volume": 9100.0,
+   "volume": 9200.0,
    "price_time": null,
    "price_source": "ShareSansar",
    "weekly_nav": 9.88,
@@ -514,7 +514,7 @@
    "asset_cash_pct": 27.95,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.89,
-   "pe_ratio": 28.97,
+   "pe_ratio": 28.86,
    "outlier": false,
    "fit_residual": -1.51
   },
@@ -548,7 +548,7 @@
    "asset_cash_pct": 9.0,
    "asset_fixed_income_pct": 5.21,
    "expense_ratio_pct": 2.82,
-   "pe_ratio": 42.77,
+   "pe_ratio": 42.86,
    "outlier": false,
    "fit_residual": -1.79
   },
@@ -582,7 +582,7 @@
    "asset_cash_pct": 5.34,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.85,
-   "pe_ratio": 52.71,
+   "pe_ratio": 52.73,
    "outlier": false,
    "fit_residual": -2.23
   },
@@ -616,7 +616,7 @@
    "asset_cash_pct": 4.72,
    "asset_fixed_income_pct": 2.34,
    "expense_ratio_pct": 2.14,
-   "pe_ratio": 69.01,
+   "pe_ratio": 68.91,
    "outlier": false,
    "fit_residual": -1.44
   },
@@ -650,7 +650,7 @@
    "asset_cash_pct": 28.56,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.05,
-   "pe_ratio": 28.89,
+   "pe_ratio": 28.82,
    "outlier": false,
    "fit_residual": -0.95
   },
@@ -718,7 +718,7 @@
    "asset_cash_pct": 9.84,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.85,
-   "pe_ratio": 65.78,
+   "pe_ratio": 65.81,
    "outlier": false,
    "fit_residual": -1.19
   },
@@ -752,7 +752,7 @@
    "asset_cash_pct": 6.51,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.96,
-   "pe_ratio": 53.02,
+   "pe_ratio": 53.04,
    "outlier": false,
    "fit_residual": -0.76
   },
@@ -820,7 +820,7 @@
    "asset_cash_pct": 32.14,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.65,
-   "pe_ratio": 51.95,
+   "pe_ratio": 51.68,
    "outlier": false,
    "fit_residual": -0.38
   },
@@ -854,7 +854,7 @@
    "asset_cash_pct": 17.55,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.79,
-   "pe_ratio": 63.1,
+   "pe_ratio": 63.06,
    "outlier": false,
    "fit_residual": -0.43
   },
@@ -888,7 +888,7 @@
    "asset_cash_pct": 21.03,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.81,
-   "pe_ratio": 49.1,
+   "pe_ratio": 49.01,
    "outlier": false,
    "fit_residual": -0.2
   },
@@ -922,7 +922,7 @@
    "asset_cash_pct": 16.13,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.86,
-   "pe_ratio": 67.07,
+   "pe_ratio": 66.86,
    "outlier": false,
    "fit_residual": -0.71
   },
@@ -956,7 +956,7 @@
    "asset_cash_pct": 14.79,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.83,
-   "pe_ratio": 57.77,
+   "pe_ratio": 57.79,
    "outlier": false,
    "fit_residual": -0.43
   },
@@ -990,7 +990,7 @@
    "asset_cash_pct": 10.89,
    "asset_fixed_income_pct": 9.48,
    "expense_ratio_pct": 1.93,
-   "pe_ratio": 47.19,
+   "pe_ratio": 47.06,
    "outlier": false,
    "fit_residual": 0.31
   },
@@ -1024,7 +1024,7 @@
    "asset_cash_pct": 8.62,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.87,
-   "pe_ratio": 68.69,
+   "pe_ratio": 68.55,
    "outlier": false,
    "fit_residual": -0.53
   },
@@ -1038,11 +1038,11 @@
    "years_to_maturity": 2.67,
    "maturity_bucket": "2-5y",
    "ltp": 10.0,
-   "prev_close": null,
-   "change_pct": null,
-   "volume": null,
-   "price_time": null,
-   "price_source": "NepseAlpha (NAV page)",
+   "prev_close": 9.9,
+   "change_pct": 1.010101010101,
+   "volume": 31100.0,
+   "price_time": "2026-12-22 14:59:59",
+   "price_source": "NepseAlpha",
    "weekly_nav": 10.71,
    "weekly_nav_date": "2026-12-11",
    "weekly_nav_age_days": 12,
@@ -1058,7 +1058,7 @@
    "asset_cash_pct": 12.23,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.86,
-   "pe_ratio": 38.27,
+   "pe_ratio": 38.19,
    "outlier": false,
    "fit_residual": -0.24
   },
@@ -1092,7 +1092,7 @@
    "asset_cash_pct": 6.28,
    "asset_fixed_income_pct": 2.45,
    "expense_ratio_pct": 2.18,
-   "pe_ratio": 35.62,
+   "pe_ratio": 35.54,
    "outlier": false,
    "fit_residual": -0.25
   },
@@ -1106,11 +1106,11 @@
    "years_to_maturity": 0.77,
    "maturity_bucket": "<2y",
    "ltp": 9.6,
-   "prev_close": null,
-   "change_pct": null,
-   "volume": null,
-   "price_time": null,
-   "price_source": "NepseAlpha (NAV page)",
+   "prev_close": 9.6,
+   "change_pct": 0.0,
+   "volume": 3400.0,
+   "price_time": "2026-12-22 14:59:59",
+   "price_source": "NepseAlpha",
    "weekly_nav": 10.26,
    "weekly_nav_date": "2026-12-11",
    "weekly_nav_age_days": 12,
@@ -1126,7 +1126,7 @@
    "asset_cash_pct": 22.15,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.8,
-   "pe_ratio": 57.79,
+   "pe_ratio": 57.87,
    "outlier": false,
    "fit_residual": -0.23
   },
@@ -1142,7 +1142,7 @@
    "ltp": 12.75,
    "prev_close": 12.69,
    "change_pct": 0.47,
-   "volume": 121127.0,
+   "volume": 136127.0,
    "price_time": null,
    "price_source": "ShareSansar",
    "weekly_nav": 13.59,
@@ -1160,7 +1160,7 @@
    "asset_cash_pct": 13.31,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.4,
-   "pe_ratio": 34.59,
+   "pe_ratio": 34.48,
    "outlier": false,
    "fit_residual": 0.46
   },
@@ -1194,7 +1194,7 @@
    "asset_cash_pct": 4.14,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.92,
-   "pe_ratio": 67.63,
+   "pe_ratio": 67.72,
    "outlier": false,
    "fit_residual": 0.71
   },
@@ -1228,7 +1228,7 @@
    "asset_cash_pct": 25.08,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.26,
-   "pe_ratio": 59.92,
+   "pe_ratio": 59.71,
    "outlier": false,
    "fit_residual": 1.43
   },
@@ -1262,7 +1262,7 @@
    "asset_cash_pct": 9.0,
    "asset_fixed_income_pct": 7.99,
    "expense_ratio_pct": 1.89,
-   "pe_ratio": 65.0,
+   "pe_ratio": 64.77,
    "outlier": false,
    "fit_residual": 0.95
   },
@@ -1296,7 +1296,7 @@
    "asset_cash_pct": 8.46,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.03,
-   "pe_ratio": 55.67,
+   "pe_ratio": 55.66,
    "outlier": false,
    "fit_residual": 1.25
   },
@@ -1330,7 +1330,7 @@
    "asset_cash_pct": 5.26,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.97,
-   "pe_ratio": 59.12,
+   "pe_ratio": 59.14,
    "outlier": false,
    "fit_residual": 1.72
   },
@@ -1364,7 +1364,7 @@
    "asset_cash_pct": 3.32,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.03,
-   "pe_ratio": 51.97,
+   "pe_ratio": 51.85,
    "outlier": false,
    "fit_residual": 3.02
   },
@@ -1398,7 +1398,7 @@
    "asset_cash_pct": 8.46,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.89,
-   "pe_ratio": 33.49,
+   "pe_ratio": 33.43,
    "outlier": false,
    "fit_residual": 3.13
   },
@@ -1432,7 +1432,7 @@
    "asset_cash_pct": 9.37,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.26,
-   "pe_ratio": 51.14,
+   "pe_ratio": 51.04,
    "outlier": false,
    "fit_residual": 3.62
   },
@@ -1466,7 +1466,7 @@
    "asset_cash_pct": 4.68,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.04,
-   "pe_ratio": 71.34,
+   "pe_ratio": 71.23,
    "outlier": false,
    "fit_residual": 3.23
   },
@@ -1500,7 +1500,7 @@
    "asset_cash_pct": 10.4,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 2.1,
-   "pe_ratio": 59.04,
+   "pe_ratio": 58.92,
    "outlier": false,
    "fit_residual": 3.89
   },
@@ -1568,7 +1568,7 @@
    "asset_cash_pct": 34.93,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.79,
-   "pe_ratio": 71.71,
+   "pe_ratio": 71.64,
    "outlier": true,
    "fit_residual": 5.66
   },
@@ -1602,7 +1602,7 @@
    "asset_cash_pct": 30.1,
    "asset_fixed_income_pct": 0.0,
    "expense_ratio_pct": 1.83,
-   "pe_ratio": 36.89,
+   "pe_ratio": 36.82,
    "outlier": true,
    "fit_residual": 5.55
   },
@@ -1636,7 +1636,7 @@
    "asset_cash_pct": 11.58,
    "asset_fixed_income_pct": 9.34,
    "expense_ratio_pct": 2.2,
-   "pe_ratio": 71.46,
+   "pe_ratio": 71.37,
    "outlier": true,
    "fit_residual": 10.32
   }
