@@ -1,13 +1,3 @@
-2026-12-28 09:00:27,343 INFO HTTP Request: GET https://www.nepalstock.com/api/nots/lives-market "HTTP/1.1 200 OK"
-2026-12-28 09:00:28,380 INFO HTTP Request: GET https://www.nepalstock.com/api/nots/nepse-data/market-open "HTTP/1.1 200 OK"
-2026-12-28 09:00:28,381 INFO nepalstock.com live        ok (4.2s)
-2026-12-28 09:00:28,385 INFO Wrote 47 funds | market OPEN | prices: {'nepalstock.com': 44, 'NepseAlpha (NAV page)': 3} | warnings: 0
-2026-12-28 09:53:24,320 INFO Run at 2026-12-28T15:38+05:45 NPT using curl_cffi
-2026-12-28 09:53:25,737 INFO NepseAlpha NAV             ok (1.4s)
-2026-12-28 09:53:26,058 INFO ShareSansar NAV            ok (0.3s)
-2026-12-28 09:53:26,539 INFO ShareSansar live           ok (0.5s)
-2026-12-28 09:53:26,878 INFO NepseAlpha live            ok (0.3s)
-2026-12-28 09:53:26,882 INFO Wrote 47 funds | market closed | prices: {'ShareSansar': 44, 'NepseAlpha': 3} | warnings: 0
 2026-12-28 12:13:15,769 INFO Run at 2026-12-28T17:58+05:45 NPT using curl_cffi
 2026-12-28 12:13:16,630 INFO NepseAlpha NAV             ok (0.9s)
 2026-12-28 12:13:17,020 INFO ShareSansar NAV            ok (0.4s)
@@ -158,3 +148,13 @@
 2026-12-31 06:38:03,262 INFO HTTP Request: GET https://www.nepalstock.com/api/nots/nepse-data/market-open "HTTP/1.1 200 OK"
 2026-12-31 06:38:03,262 INFO nepalstock.com live        ok (4.3s)
 2026-12-31 06:38:03,268 INFO Wrote 47 funds | market OPEN | prices: {'nepalstock.com': 37, 'NepseAlpha (NAV page)': 10} | warnings: 0
+2026-12-31 07:49:39,167 INFO Run at 2026-12-31T13:34+05:45 NPT using curl_cffi
+2026-12-31 07:49:40,751 INFO NepseAlpha NAV             ok (1.6s)
+2026-12-31 07:49:41,046 INFO ShareSansar NAV            ok (0.3s)
+2026-12-31 07:49:41,407 INFO ShareSansar live           ok (0.4s)
+2026-12-31 07:49:41,725 INFO NepseAlpha live            ok (0.3s)
+2026-12-31 07:49:44,066 INFO HTTP Request: GET https://www.nepalstock.com/api/authenticate/prove "HTTP/1.1 200 OK"
+2026-12-31 07:49:45,967 INFO HTTP Request: GET https://www.nepalstock.com/api/nots/lives-market "HTTP/1.1 200 OK"
+2026-12-31 07:49:47,265 INFO HTTP Request: GET https://www.nepalstock.com/api/nots/nepse-data/market-open "HTTP/1.1 200 OK"
+2026-12-31 07:49:47,265 INFO nepalstock.com live        ok (5.5s)
+2026-12-31 07:49:47,272 INFO Wrote 47 funds | market OPEN | prices: {'nepalstock.com': 46, 'NepseAlpha (NAV page)': 1} | warnings: 0
